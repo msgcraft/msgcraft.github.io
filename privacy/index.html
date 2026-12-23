@@ -39,7 +39,7 @@
     <h2>Summary</h2>
     <ul>
       <li>The developer runs a server only for "Seeing other Telecraft users" when you turn it on (see 2(9); nothing is stored), and otherwise the app sends the developer nothing. If you buy a paid item, the developer can see only the sales totals and order information that Apple or Google shows in its store console (see 2(5)). If you send a report or support e-mail yourself, the developer receives that e-mail (see 2(6)). If you open a ticket on the Telecraft Discord support server, the developer receives what you post there (see 2(7)).</li>
-      <li>The app stores its data only on your device (it is not included in Android's Google Drive backup; on iPhone it can be part of your own iCloud or computer backup of the device).</li>
+      <li>The app stores its data on your device (on Android the server list, settings and account names can be part of your own Google backup; on iPhone the app's data can be part of your own iCloud or computer backup of the device).</li>
       <li>The app connects directly to the Minecraft servers you choose and any server they move you to (see 2(1)), to the Microsoft, Xbox and Mojang services needed for sign-in, to Mojang's file servers for language files, to Mojang's profile services when you look up a player or faces are shown, to Cloudflare or Google to look up server addresses, to the App Store or Google Play, and to imgur, YouTube and Gyazo for chat link previews (other sites only when you tap). Some of these connections happen automatically, for example when the app starts (see section 2).</li>
       <li>No ads, no analytics, no tracking.</li>
       <li>Paid items are paid through Apple or Google only. The developer never receives card or payment details.</li>
@@ -159,7 +159,7 @@
     <li>Removing an account in the app's settings deletes that account's tokens and signing key from the device.</li>
     <li>You can clear a server's chat history from the chat screen menu; deleting a server also deletes its chat history, and removing an account deletes its sign-in data.</li>
     <li>The purchase record itself stays with your Apple or Google account; after reinstalling, use Restore purchases.</li>
-    <li>Uninstalling the app deletes its data. On iPhone, however, the system may keep Microsoft sign-in data stored in the Keychain (secure storage) after the app is deleted; the app erases such leftovers the next time it is installed and opened. To erase them right away, remove the account in the app before uninstalling it.</li>
+    <li>Uninstalling the app deletes its data, including the chat history. However, while Settings &gt; Data &gt; "Keep data after deleting the app" is on (the default), your server list (with each server's settings), app settings and accounts are kept so they can come back when you install the app again: on iPhone in this device's Keychain (secure storage), together with the sign-in data; on Android in your own Google account's backup, encrypted and without sign-in data. They are not sent to the developer. To keep nothing, turn the switch off before uninstalling: on iPhone the kept copy is erased at once, and on Android it is left out from the next phone backup. If you uninstall with the switch off, sign-in data may still remain in the iPhone Keychain; the app erases it the next time it is installed and opened. To erase it right away, remove the account in the app before uninstalling it.</li>
     <li>You can revoke the app's access to your Microsoft account at any time at <a href="https://account.live.com/consent/Manage">https://account.live.com/consent/Manage</a></li>
     <li>Deleting a server or an account, or changing a server's address, deletes the login-plugin passwords saved for it. The same iPhone Keychain note applies: leftovers are erased the next time the app is opened.</li>
     <li>You can share a server's chat log with another app through the system share sheet; the app does not send it anywhere by itself. A shared chat log contains the names and messages of other players in that server's chat (players you muted are left out); share it only where appropriate.</li>
@@ -199,7 +199,7 @@
     <h2>요약</h2>
     <ul>
       <li>개발자는 'Telecraft 이용자끼리 서로 알아보기'를 켠 경우에만 쓰는 서버를 운영하며(아래 2장 (9), 저장하지 않음), 그 밖에는 앱이 개발자에게 보내는 정보가 없습니다. 유료 항목을 구매하면 Apple 또는 Google이 스토어 콘솔에서 보여 주는 판매 집계와 주문 정보만 개발자가 볼 수 있습니다(아래 2장 (5)). 신고 메일이나 문의 메일을 직접 보내면 개발자가 그 메일을 받습니다(아래 2장 (6)). 디스코드 문의 서버에서 문의를 열면 개발자가 그 내용을 받습니다(아래 2장 (7)).</li>
-      <li>앱의 데이터는 여러분의 기기에만 저장됩니다(안드로이드의 Google 드라이브 백업에는 들어가지 않으며, iPhone에서는 사용자 본인의 iCloud 또는 컴퓨터 기기 백업에 포함될 수 있습니다).</li>
+      <li>앱의 데이터는 여러분의 기기에 저장됩니다(안드로이드에서는 서버 목록, 설정, 계정 이름이 사용자 본인의 Google 백업에, iPhone에서는 앱 데이터가 사용자 본인의 iCloud 또는 컴퓨터 기기 백업에 포함될 수 있습니다).</li>
       <li>앱은 여러분이 고른 마인크래프트 서버와 그 서버가 옮겨 보내는 서버(2장 (1)), 로그인에 필요한 Microsoft·Xbox·Mojang 서비스, 언어 파일을 받는 Mojang 파일 서버, 플레이어를 찾거나 얼굴을 보여 줄 때 묻는 Mojang 프로필 서비스, 서버 주소를 조회하는 Cloudflare 또는 Google, App Store 또는 Google Play, 채팅의 링크 미리보기를 불러오는 imgur·YouTube·Gyazo(그 밖의 사이트는 누를 때만)에 직접 연결합니다. 이 가운데 일부는 앱을 시작할 때처럼 자동으로 연결됩니다(2장).</li>
       <li>광고, 분석 도구, 사용자 추적이 없습니다.</li>
       <li>유료 항목은 Apple 또는 Google을 통해서만 결제됩니다. 개발자는 카드나 결제 정보를 받지 않습니다.</li>
@@ -320,7 +320,7 @@
     <li>앱 설정에서 계정을 삭제하면 그 계정의 로그인 정보와 서명 키가 기기에서 삭제됩니다.</li>
     <li>채팅 화면 메뉴에서 채팅 기록을 지울 수 있고, 서버를 삭제하면 그 서버의 채팅 기록도 함께 삭제됩니다. 계정을 삭제하면 그 계정의 로그인 정보가 삭제됩니다.</li>
     <li>구매 기록 자체는 Apple 또는 Google 계정에 남으며, 앱을 다시 설치하면 '구매 복원'으로 되찾을 수 있습니다.</li>
-    <li>앱을 삭제하면 앱 데이터도 함께 삭제됩니다. 단, iPhone에서는 운영체제가 키체인(보안 저장소)에 있는 Microsoft 로그인 정보를 앱 삭제 후에도 남겨 둘 수 있습니다. 앱을 다시 설치해 처음 실행하면 남은 로그인 정보를 자동으로 지웁니다. 바로 지우려면 앱을 삭제하기 전에 앱에서 계정을 삭제하십시오.</li>
+    <li>앱을 삭제하면 채팅 기록을 포함한 앱 데이터가 함께 삭제됩니다. 단, 설정 &gt; 데이터 &gt; '앱을 지워도 데이터 남기기'가 켜져 있으면(기본 켜짐) 다시 설치할 때 되살리도록 서버 목록(서버별 설정 포함), 앱 설정, 계정이 남습니다. iPhone에서는 이 기기의 키체인(보안 저장소)에 로그인 정보와 함께 남고, Android에서는 로그인 정보 없이 사용자 본인의 Google 계정 백업에 암호화되어 남습니다. 개발자에게는 전송되지 않습니다. 남기지 않으려면 앱을 삭제하기 전에 이 스위치를 끄십시오. iPhone에서는 남겨 둔 사본이 바로 지워지고, Android에서는 다음 휴대폰 백업 때부터 빠집니다. 끈 채로 앱을 삭제하면 iPhone 키체인에 로그인 정보가 남을 수 있으나, 앱을 다시 설치해 처음 실행할 때 자동으로 지웁니다. 바로 지우려면 앱을 삭제하기 전에 앱에서 계정을 삭제하십시오.</li>
     <li>앱의 Microsoft 계정 접근 권한은 언제든지 <a href="https://account.live.com/consent/Manage">https://account.live.com/consent/Manage</a> 에서 철회할 수 있습니다.</li>
     <li>서버나 계정을 삭제하거나 서버 주소를 바꾸면 그 서버(계정)에 저장된 로그인 플러그인 비밀번호도 삭제됩니다. iPhone 키체인에 남는 경우는 위와 같이 앱을 다시 열 때 지웁니다.</li>
     <li>서버의 채팅 기록은 시스템 공유 창으로 다른 앱에 직접 공유할 수 있습니다. 앱이 스스로 어딘가로 보내지는 않습니다. 공유한 채팅 기록에는 그 서버 채팅에 있던 다른 플레이어의 이름과 메시지가 들어 있으니(차단한 플레이어는 빠짐) 적절한 곳에만 공유하십시오.</li>
